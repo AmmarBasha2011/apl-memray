@@ -1,0 +1,18 @@
+{
+  "name": "memray",
+  "version": "1.0.0",
+  "title": "مكتبة memray للغة APL",
+  "description": "محلل ذاكرة بايثون. كلمات عربية للغة APL تلف حزمة memray.",
+  "entry": "memray_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "memray"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "memray"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-memray"
+}
